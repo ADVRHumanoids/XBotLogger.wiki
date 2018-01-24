@@ -2,9 +2,9 @@
 - [[Logger|XBotLogger#logger]]
     - [[Severity levels|XBotLogger#severity-levels]]
     - [[Message types|XBotLogger#message-types]]
-    - [[Quick start|XBotLogger#quick-start-1]]
+    - [[Quick start|XBotLogger#quick-start]]
 - [[MatLogger|XBotLogger#matlogger]]
-    - [[Quick start|XBotLogger#quick-start-2]]
+    - [[Quick start|XBotLogger#quick-start-1]]
 
 
 ## Logger 
