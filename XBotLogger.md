@@ -78,7 +78,6 @@ In this simple code, the *MatLogger* library is used to:
 The code will generate a `.mat` files inside the `/tmp` folder
 ```c++
 #include <XBotLogger/Logger.hpp>
-#include <unistd.h>
 
 int main(int argc, char **argv){
 
