@@ -74,6 +74,7 @@ int main(int argc, char ** argv)
 In this simple code, the *MatLogger* library is used to:
 1) log a stream of data in the following forms: `std::vector<double>`, `Eigen::VectorXd`, `Eigen::MatrixXd`, `double`
 2) log a single, big matrix
+
 The code will generate a `.mat` files inside the `/tmp` folder
 ```c++
 #include <XBotLogger/Logger.hpp>
